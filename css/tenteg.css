@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    line-height: 1.6;
+}
+
+.kontainer{
+    width: 1100px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.main-header{
+    background-color: #e8e8e8;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #ddd;
+}
+
+
+.main-header .kontainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: 600;
+    color: #b44715;
+    text-decoration: none;
+    
+}
+
+.main-nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    text-decoration: none;
+    align-items: center;
+}
+
+.main-nav a{
+    text-decoration: none;
+    color: #b44715;
+    font-weight: 400;
+    padding: 4px 6px;
+    transition: color 0,3s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-nav a:hover{
+    color: #ff6600;
+    transform: scale(1.05);
+}
+
+.ml{
+    background-color: #d4c0c0;
+    border-radius: 10px;
+    transition: color 0,3s ease-in-out;
+}
+
+.ml:hover{
+    color: #964007;
+    transform: scale(1.06);
+}
+
+.tentang{
+    display: flex;
+    flex-direction: row;
+    background-color: #ece8e8;
+    padding: 50px;
+    border: rgba(66, 66, 66, 0.795) 1px solid;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.521);
+}
+
+img{
+    width: 400px;
+    height: 400px;
+    margin-right: 50px;
+    border-radius: 50%;
+}
+
+main{
+    padding: 50px;
+    
+}
+
+.apa-aja{
+    font-size: 20px;
+    color: #b44715;
+}
+
+.o{
+    margin: 10px 0;
+    font-size: 18px;
+    color: #964007;
+}
+
+.Quote{
+    font-style: italic;
+    margin-top: 20px;
+    color: #b44715;
+    background-color: #ece8e8;
+    padding: 20px;  
+    border-left: 5px solid #b44715;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.521);
+}
+
+.hobi-minat {
+  padding: 20px;
+  margin: 20px;
+  background: #ece8e8;
+  border-radius: 12px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.61);
+  color: #b44715;
+}
+.hobi-minat h2 {
+  color: #b44715;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #b44715;
+  padding-bottom: 0.5rem;
+}
+
+.ppp{
+    text-align: center;
+    font-size: 22px;
+    color: #b44715;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.skill {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 60px;             /* gap lebih pas */
+    padding: 90px 40px;    /* background lebih besar & rapi */
+    max-width: 1300px;     /* lebih lebar supaya 3–3 stabil */
+    margin: 50px auto;
+
+    background-color: #b44715;
+    border-radius: 30px;
+
+    /* efek lembut */
+    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.25);
+}
+
+.skill > div {
+    background-color: #e8dede;
+    padding: 15px;
+    border-radius: 15px;
+
+    width: 220px;     /* ukuran card tetap */
+    text-align: center;
+
+    transition: 
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.skill > div:hover {
+    transform: scale(1.06);
+    background-color: #f0e5e5;
+    box-shadow: 0 0 20px rgba(194, 186, 186, 0.671);
+}
+
+.skill img {
+    width: 200px;     /* sesuai permintaan */
+    height: auto;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.skill p {
+    font-size: 20px;
+    color: #6a2d06; 
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+
+/* List & Code */
+ul, ol {
+  padding-left: 1.4rem;
+  color: #b44715;
+}
+pre {
+  background: #b44715;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  box-shadow: 0 0 10px rgba(0,255,200,0.2);
+}
+
+.faq{
+    margin: 20px;
+    padding: 20px;
+    background: #ece8e8;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.61);
+    color: #b44715;
+}
+
+details {
+  background: #b44715;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #b44715;
+}
+summary {
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+}
+details[open] {
+  box-shadow: 0 0 10px rgba(180, 71, 21, 0.6);
+}
+
+details p {
+  margin-top: 10px;
+  color: #fff;
+}
+
+details ul, details ol {
+  color: #fff;
+}
+
+.tom{
+    text-align: center;
+    padding: 5px 5px;
+    background-color: #e8e8e8;
+    border-top: 1px solid #ddd;
+    margin-top: 5px;
+    list-style: none;
+    color: #b44715;
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.tom:hover{
+    background-color: #b8acac;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.521);
+}
+
+.tom a{
+    text-decoration: none;
+    color: #b44715;
+}
+
+footer{
+    text-align: center;
+    padding: 20px 0;
+    background-color:  rgb(139, 105, 12);
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    color: white;
+}
+
+
