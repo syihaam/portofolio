@@ -140,32 +140,28 @@ main{
 }
 
 .skill {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
 
-    gap: 60px;             /* gap lebih pas */
-    padding: 90px 40px;    /* background lebih besar & rapi */
-    max-width: 1300px;     /* lebih lebar supaya 3–3 stabil */
-    margin: 50px auto;
+    gap: 30px;              /* jarak sedikit lebih rapat */
+    padding: 50px 20px;     /* area oranye lebih kecil */
+    max-width: 1000px;      /* KECILKAN area oranye */
+    margin: 0 auto;
 
     background-color: #b44715;
-    border-radius: 30px;
-
-    /* efek lembut */
-    box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.25);
+    border-radius: 25px;
 }
 
 .skill > div {
     background-color: #e8dede;
-    padding: 15px;
-    border-radius: 15px;
+    padding: 20px;
+    border-radius: 18px;
 
-    width: 220px;     /* ukuran card tetap */
+    width: 240px;           /* card lebih kecil */
     text-align: center;
 
-    transition: 
+    transition:
         transform 0.25s ease,
         box-shadow 0.25s ease,
         background-color 0.25s ease;
